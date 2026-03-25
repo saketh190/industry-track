@@ -1,0 +1,64 @@
+# Python cache
+
+**pycache**/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+
+.env
+venv/
+env/
+
+# VS Code / IDE
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Database files
+
+*.db
+*.sqlite3
+
+# Chroma / vector DB storage (if used)
+
+chroma/
+*.parquet
+
+# Cache folders
+
+.cache/
+
+# Temporary files
+
+*.tmp
+*.temp
+
+# Secrets / API keys
+
+.env.*
+*.env
+
+# Build / dist
+
+build/
+dist/
+*.egg-info/
+
+# Jupyter notebooks checkpoints
+
+.ipynb_checkpoints/
+
+# Misc
+
+*.bak
+*.swp
